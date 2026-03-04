@@ -1,4 +1,4 @@
 {
-  "ProductionOnly": "This value is from a .json file (git, Production profile)",
-  "SomeListOfStrings": ["Tango", "Uniform", "Victor"]
+  "ProductionOnly": "This value is from a .json file (git v2, Production profile)",
+  "SomeListOfStrings": ["Zulu", "Alfa", "Bravo-Two"]
 }

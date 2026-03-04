@@ -1,8 +1,9 @@
-SomeString: "Hello from Git!"
-SomeNumber: 99
-SomeDecimal: 2.718
-SomeBoolean: false
+SomeString: "Hello from Git (v2 branch)!"
+SomeNumber: 100
+SomeDecimal: 1.618
+SomeBoolean: true
 SomeListOfStrings:
-  - Delta
-  - Echo
-  - Foxtrot
+  - Golf
+  - Hotel
+  - India
+  - Juliet

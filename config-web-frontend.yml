@@ -1,0 +1,8 @@
+SomeString: "Hello from Git!"
+SomeNumber: 99
+SomeDecimal: 2.718
+SomeBoolean: false
+SomeListOfStrings:
+  - Delta
+  - Echo
+  - Foxtrot

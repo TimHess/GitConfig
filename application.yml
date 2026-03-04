@@ -1,0 +1,5 @@
+Info:
+  Description: "Served from local Git repository"
+  Url: "https://github.com/SteeltoeOSS/AspireExperiments"
+
+ValueFromGit: "This key only exists in the Git source"
